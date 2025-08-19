@@ -1,0 +1,16 @@
+---
+title: "Default template"
+output: html_notebook
+date_of_creation: ""
+editor_options:
+  chunk_output_type: console
+---
+
+# Packages
+```{r}
+
+library(tidyverse)
+library(delutils)
+
+```
+

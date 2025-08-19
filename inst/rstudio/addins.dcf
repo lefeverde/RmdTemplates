@@ -1,0 +1,4 @@
+Name: New: Default Rmd
+Description: Create a new Rmd named after the directory, with date stamped
+Binding: new_default_rmd
+Interactive: false
